@@ -1,0 +1,16 @@
+/.venv
+/_tmp_tifs
+/cru_pre_1990_2019_yearly.gpkg
+/cru_pre_1990_2019_yearly_README.txt
+/data
+/merged_panel.csv
+/output.csv
+/panel_data_3yr_avg.csv
+/pre_annual_1990_2019.tif
+/requirements.txt
+/tmp_annual_1990_2019.tif
+/histograms
+/outputs
+/*.tif
+/*.csv
+/*.txt
